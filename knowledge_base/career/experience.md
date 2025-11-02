@@ -78,16 +78,33 @@
 
 ---
 
-## 🧱 Freelance Developer  
+## 🧱 Freelance & Personal Development  
 **Independent Projects**  
 📆 2018 – Present  
 
-- Built and deployed multiple personal and contract projects across web and automation domains.  
-- Created a **Forex Trading Bot** using **MQL5**, capable of backtesting and live execution with adaptive trade logic.  
-- Developed a **School Management System** for educational institutions — managing attendance, grading, and analytics via **React + Node.js + MySQL** still under development.  
-- Built open-source developer utilities including **SMDLint (VSCode Extension)**, **Svelte Form**, and **Svelte Modal**.  
-- Contributed to Web3 ecosystems with **BoitheBear** and **URSA Genesis NFT** projects.  
+- Currently building a **School Management System** (React + NestJS + PostgreSQL + Docker) for educational institutions.  
+- Developed open-source tools: **SMDLint (VSCode Extension)**, **Svelte Form**, and **Svelte Modal** for the developer community.  
+- Created a **Forex Trading Bot** using **MQL5** with backtesting and live execution capabilities.  
+- Contributed to Web3 ecosystem with **BoitheBear** and **URSA Genesis NFT** projects.  
 
-Working on my personal projects are what really gave me the best joy through out my career it opened my eyes and i learnt alot
+Personal projects provide a creative outlet for experimentation and learning emerging technologies outside of professional work.
 
-**Notable Skills:** MQL5, React, Node.js, MySQL, Web3, Smart Contracts, Open Source Development
+**Notable Skills:** React, NestJS, PostgreSQL, Docker, TypeScript, Node.js, VSCode Extensions, Svelte, MQL5, Web3, Smart Contracts, Open Source Development
+
+---
+
+## 📊 Career Summary
+
+**Core Strengths:**
+- **Full-Stack Development:** 6+ years building production applications with modern frameworks
+- **Backend Expertise:** Strong focus on NestJS, PostgreSQL, TypeORM, and Docker containerization
+- **Frontend Mastery:** React, Next.js, TypeScript with emphasis on scalable architecture
+- **Leadership:** Led technical teams, mentored developers, and architected scalable systems
+- **AI Integration:** Experience with GPT-4, DeepSeek, and Perplexity AI in production environments
+- **Blockchain:** Built decentralized applications on Cardano and AVAX networks
+- **DevOps:** Docker containerization and deployment workflows
+- **Technical Communication:** 2+ years writing educational content for developer audiences
+
+**Primary Tech Stack:** NestJS, PostgreSQL, Docker, React, Next.js, TypeScript, Node.js, TypeORM
+
+**Primary Focus:** Professional software development with a strong emphasis on scalable architecture, team leadership, and delivering business value through technology.
