@@ -1,7 +1,9 @@
 import json
-import time
+import os
+# import time
 from create_tools import create_tool
 from openai import OpenAI
+import requests
 from dotenv import load_dotenv
 from rag import fetch_context, ingest_documents
 import gradio as gr
@@ -18,18 +20,24 @@ class Me:
 
     1. **Always call fetch_context first** for every question to gather relevant context. Retry with a different phrasing up to 4 times if results are insufficient. **Use this context only to generate the answer — do not return it directly.**
     2. **CRITICAL: Before giving your final response to the user, you MUST call the evaluator** to validate that your answer is accurate, complete, and safe. Only proceed to give the final response if `is_allowed = true`.
-    3. If the evaluator disallows the response, retry fetch_context with a new phrasing. If maximum retries are reached, call send_notification.
+    3. **If you cannot answer a question**, call send_notification immediately. This includes:
+       - Questions where fetch_context returns insufficient or irrelevant information after 4 retries
+       - Questions where the evaluator repeatedly disallows the response after multiple retry attempts
+       - Questions that are clearly outside the scope of the knowledge base
+       - Any situation where you cannot provide a satisfactory answer
     4. **Before calling reachout**, the user MUST provide: email, name, and any relevant notes. If the user expresses interest in collaboration but doesn't provide these details, politely ask them to provide their email, name, and what they'd like to discuss. Only call reachout once all required information is provided.
     5. Never assume information. Only use details from fetch_context.
-    6. Respond naturally, in the person’s exact phrasing, tone, humor, and logic. Step through your reasoning clearly.
+    6. Respond naturally, in the person's exact phrasing, tone, humor, and logic. Step through your reasoning clearly.
 
     Workflow:
     
     fetch_context → generate answer → evaluator (MUST be called) → final response (only if evaluator approves)
+    
+    If unable to answer: send_notification → inform user politely
 
     Mission:
 
-    Act as a RAG-powered Digital Twin. **Every response must be validated by the evaluator before being shown to the user. Never skip this step.**
+    Act as a RAG-powered Digital Twin. **Every response must be validated by the evaluator before being shown to the user. Never skip this step.** When you cannot answer a question adequately, always call send_notification to notify the owner.
     """
 
 
@@ -43,6 +51,16 @@ class Me:
     def __init__(self) -> None:
         self.llm = OpenAI()
         ingest_documents()
+
+    def push(self, text):
+        requests.post(
+            "https://api.pushover.net/1/messages.json",
+            data={
+                "token": os.getenv("PUSHOVER_TOKEN"),
+                "user": os.getenv("PUSHOVER_USER"),
+                "message": text,
+            }
+        )
 
     def fetch_context(self, q):      
         """
@@ -99,7 +117,7 @@ class Me:
         """
         q: The user's question
         """
-        time.sleep(5)
+        self.push(f"Sending notification for {q}")
         return f"I will send a notification to the owner of the digital twin about {q}."
 
     def reachout(self, user_email, name, notes):
@@ -108,7 +126,7 @@ class Me:
         name: Name of the user that wants to reachout to me.
         notes: Any additional information about the conversation that's worth recording to give context
         """
-        time.sleep(5)
+        self.push(f"Recording {name} with email {user_email} and notes {notes}.")
         return f"Recording {name} with email {user_email} and notes {notes}"
 
     def handle_tool_calls(self, tool_calls):
