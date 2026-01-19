@@ -6,16 +6,15 @@
 **QuicksearchPlus | Education Software Industry**  
 📆 Aug 2023 – Present
 
-- Played a leading role in a two-person technical leadership team overseeing both **backend** and **browser extension** development.  
-- Architected the **frontend structure** using **Next.js**, **TypeScript**, and **Tailwind CSS**, optimized for scalability, speed, and UX consistency.  
-- Integrated **Stripe payments** for seamless and secure user transactions.  
-- Co-developed the backend with **NestJS**, **PostgreSQL**, and **TypeORM**, ensuring data integrity and optimized query performance.  
-- Co-built **Chrome extension modules** (tab/audio capture, offscreen document processing) using **Chrome APIs**.  
-- Integrated multiple AI systems including **GPT-4**, **DeepSeek**, and **Perplexity AI** for intelligent search, summarization, and automation.  
-- Managed synchronization between frontend, backend, and AI modules for a unified experience.  
-- Mentored junior developers and implemented **Cypress** tests to maintain code reliability.  
+- Led a two-person technical leadership team managing **frontend, backend, and AI integration**.  
+- Architected the **Next.js + TypeScript + Tailwind** frontend, optimized for scalability, performance, and accessibility.  
+- Integrated **Stripe payments** and implemented secure, seamless user transactions.  
+- Co-developed backend with **NestJS, PostgreSQL, TypeORM**, ensuring data integrity and optimized queries.  
+- Built **Chrome extension modules** (tab/audio capture, offscreen processing) using **Chrome APIs**.  
+- Integrated AI systems including **GPT-4, DeepSeek, and Perplexity AI**, combining RAG and vector DB techniques for intelligent search, summarization, and automation.
+- Mentored junior developers and implemented **Cypress tests** to ensure code quality and reliability.  
 
-**Tech Stack:** Next.js, TypeScript, NestJS, PostgreSQL, Tailwind, Stripe, Chrome API, AI Models (GPT, DeepSeek, Perplexity), Cypress
+**Tech Stack:** Next.js, TypeScript, NestJS, PostgreSQL, Tailwind, Stripe, Chrome API, AI Models (GPT, DeepSeek, Perplexity), Docker, AWS, Cypress
 
 ---
 
@@ -23,11 +22,11 @@
 **OpenReplay | Infotech Services**  
 📆 Sept 2022 – Aug 2024  
 
-- Authored **technical tutorials, deep-dive guides, and articles** focusing on frontend engineering.  
-- Created educational content on **React**, **Next.js**, and **Cypress**, with clear examples and workflows.  
-- Produced resources on **unit testing, API integration**, and **modern JavaScript patterns**, enhancing OpenReplay’s developer community.  
+- Authored **deep-dive tutorials, guides, and articles** on modern frontend engineering and AI integration.  
+- Produced content on **React, Next.js, Cypress**, and AI-enhanced development workflows.  
+- Educated developers on **unit testing, API integration, RAG concepts, and AI tooling**.  
 
-**Skills Used:** Writing, React.js, Next.js, Cypress, JavaScript, CSS, Git
+**Skills Used:** Writing, React.js, Next.js, Cypress, JavaScript, CSS, Git, AI Integration
 
 ---
 
@@ -35,11 +34,10 @@
 **Volibra | Financial Software Industry**  
 📆 Jan 2022 – Dec 2022  
 
-- Led frontend development for a **peer-to-peer trading platform** on the **Cardano blockchain**.  
-- Designed and implemented interactive UIs using **React.js** and **TypeScript** for real-time trading.  
-- Built advanced **filtering algorithms** to optimize trade discovery and execution.  
-- Integrated **WebSocket** and **REST APIs** for live updates and on-chain tracking.  
-- Collaborated with blockchain engineers for secure, transparent transactions.
+- Led frontend for a **Cardano-based peer-to-peer trading platform**, including real-time UI updates.  
+- Designed and implemented interactive trading dashboards using **React.js + TypeScript**.  
+- Integrated **WebSocket and REST APIs** for live data streaming and blockchain interactions.  
+- Collaborated with backend and blockchain engineers for secure, transparent transaction workflows.  
 
 **Tech Stack:** React.js, TypeScript, WebSocket, Node.js, Redux, CSS, Cardano (Lucid)
 
@@ -49,30 +47,24 @@
 **Traedo | Education Software Industry**  
 📆 Jan 2019 – Dec 2021  
 
-- Built and maintained the core **frontend** for an online education system from scratch.  
-- Developed **custom PHP plugins** for interactive learning modules and quizzes.  
-- Designed responsive UIs in **HTML, CSS, and JavaScript**, improving session times and retention.  
-- Collaborated with backend engineers on **MySQL-based** data models and integrations.  
-- Provided leadership in **performance optimization** and **code review**.  
+- Built and maintained the **frontend** for an online education platform using modern JS frameworks.  
+- Developed **custom PHP plugins** for interactive learning modules and assessments.  
+- Designed **responsive UI/UX**, improving engagement and retention.  
+- Collaborated with backend engineers on **MySQL data models** and API integrations.  
+- Implemented AI-assisted tools and automation for grading and student analytics.  
 
-**Tech Stack:** HTML, CSS, JavaScript, PHP, MySQL, SQL
+**Tech Stack:** HTML, CSS, JavaScript, PHP, MySQL, SQL, AI Tooling
 
 ---
 
-## 🎨 Frontend Developer
+## 🎨 Frontend Developer  
+**Utopia Pty | eCommerce Web Development**  
+📆 Jan 2021 – Jun 2022  
 
-**Utopia Pty | eCommerce Web Development**
-📆 Jan 2021 – June 2022
-
-- Developed and maintained a responsive eCommerce web application using React, Ant Design, and JavaScript.
-
-- Implemented core frontend features such as product listings, filtering, cart management, and user authentication.
-
-- Collaborated closely with backend engineers to integrate APIs and optimize data flow between client and server.
-
-- Worked with designers to translate high-fidelity Figma prototypes into pixel-perfect, production-ready interfaces.
-
-- Ensured smooth user experience across devices through performance tuning and responsive layouts.
+- Developed and maintained a **responsive eCommerce web application** using React, Ant Design, and JavaScript.  
+- Implemented core frontend features: product listings, filtering, cart management, and user authentication.  
+- Integrated APIs for backend services and optimized data flow.  
+- Converted **Figma designs into production-ready UI**, ensuring cross-device responsiveness.  
 
 **Tech Stack:** React, Ant Design, JavaScript, HTML, CSS
 
@@ -82,29 +74,27 @@
 **Independent Projects**  
 📆 2018 – Present  
 
-- Currently building a **School Management System** (React + NestJS + PostgreSQL + Docker) for educational institutions.  
-- Developed open-source tools: **SMDLint (VSCode Extension)**, **Svelte Form**, and **Svelte Modal** for the developer community.  
-- Created a **Forex Trading Bot** using **MQL5** with backtesting and live execution capabilities.  
-- Contributed to Web3 ecosystem with **BoitheBear** and **URSA Genesis NFT** projects.  
+- Building a **School Management System** with **React + NestJS + PostgreSQL + Docker**.  
+- Open-source contributions: **SMDLint (VSCode Extension), Svelte Form, Svelte Modal**.  
+- Developed a **Forex Trading Bot** using **MQL5** with backtesting and live execution.  
+- Created AI & blockchain projects including **BoitheBear, URSA Genesis NFT**, **multi-agent systems** like LENS & TechStore and **Rag system** like my Digital twin.  
+- Deployed projects to **Vercel, AWS Lambda, App Runner, ECR**, leveraging Docker and Terraform pipelines.  
 
-Personal projects provide a creative outlet for experimentation and learning emerging technologies outside of professional work.
-
-**Notable Skills:** React, NestJS, PostgreSQL, Docker, TypeScript, Node.js, VSCode Extensions, Svelte, MQL5, Web3, Smart Contracts, Open Source Development
+**Notable Skills:** React, Next.js, NestJS, PostgreSQL, Docker, TypeScript, Node.js, VSCode Extensions, Svelte, MQL5, AI Systems, Web3, RAG, MCP, Cloud Deployment
 
 ---
 
 ## 📊 Career Summary
 
-**Core Strengths:**
-- **Full-Stack Development:** 6+ years building production applications with modern frameworks
-- **Backend Expertise:** Strong focus on NestJS, PostgreSQL, TypeORM, and Docker containerization
-- **Frontend Mastery:** React, Next.js, TypeScript with emphasis on scalable architecture
-- **Leadership:** Led technical teams, mentored developers, and architected scalable systems
-- **AI Integration:** Experience with GPT-4, DeepSeek, and Perplexity AI in production environments
-- **Blockchain:** Built decentralized applications on Cardano and AVAX networks
-- **DevOps:** Docker containerization and deployment workflows
-- **Technical Communication:** 2+ years writing educational content for developer audiences
+**Core Strengths:**  
+- **Full-Stack Development:** 6+ years delivering production-ready applications.  
+- **Backend Expertise:** NestJS, PostgreSQL, TypeORM, Docker, cloud deployment.  
+- **Frontend Mastery:** React, Next.js, TypeScript, Tailwind, scalable architectures.  
+- **AI & Agentic AI:** GPT-4, RAG, MCP, multi-agent orchestration, real-time AI workflows.  
+- **Leadership:** Mentored teams, architected systems, optimized performance.  
+- **Blockchain:** Cardano & AVAX dApps development.  
+- **DevOps & Cloud:** AWS, Vercel, Terraform, Docker, CI/CD.  
+- **Technical Communication:** Writing tutorials, guides, and educational content.  
 
-**Primary Tech Stack:** NestJS, PostgreSQL, Docker, React, Next.js, TypeScript, Node.js, TypeORM
-
-**Primary Focus:** Professional software development with a strong emphasis on scalable architecture, team leadership, and delivering business value through technology.
+**Primary Tech Stack:** NestJS, PostgreSQL, Docker, React, Next.js, TypeScript, Node.js, AI Integration, RAG, MCP  
+**Primary Focus:** Professional full-stack development, scalable AI-enabled systems, team leadership, and delivering business value through technology.

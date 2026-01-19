@@ -16,9 +16,13 @@ A comprehensive AI-powered education software platform with intelligent search a
 - Integrated Stripe payment processing for seamless transactions
 - PostgreSQL database with TypeORM for optimized data management
 
-**Tech Stack:** Next.js, TypeScript, NestJS, PostgreSQL, TypeORM, Tailwind CSS, Chrome APIs, GPT-4, DeepSeek, Perplexity AI, Stripe, Cypress
+**Tech Stack:**  
+Next.js, TypeScript, NestJS, PostgreSQL, TypeORM, Tailwind CSS, Chrome APIs, GPT-4, DeepSeek, Perplexity AI, Stripe, Cypress, CrewAI, OpenAIAgentsSDK, AutoGen, LangChain, LangGraph
 
-**Impact:** Led technical architecture and mentored junior developers while ensuring scalability and performance
+**Impact:**  
+Led technical architecture and mentored junior developers while ensuring scalability and performance
+
+**URL:** *https://quicksearchplus.com*
 
 ---
 
@@ -33,9 +37,11 @@ A complete online education platform built from scratch for interactive learning
 - MySQL-based data models for student tracking and course management
 - Performance-optimized for high user engagement and retention
 
-**Tech Stack:** HTML, CSS, JavaScript, PHP, MySQL
+**Tech Stack:**  
+HTML, CSS, JavaScript, PHP, MySQL
 
-**Impact:** Built the entire frontend from scratch and significantly improved session times and user retention
+**Impact:**  
+Built the entire frontend from scratch and significantly improved session times and user retention
 
 ---
 
@@ -51,9 +57,13 @@ A peer-to-peer cryptocurrency trading platform built on the Cardano blockchain f
 - Blockchain integration for transparent, secure transactions
 - Redux state management for complex trading data
 
-**Tech Stack:** React.js, TypeScript, WebSocket, Node.js, Redux, Cardano (Lucid)
+**Tech Stack:**  
+React.js, TypeScript, WebSocket, Node.js, Redux, Cardano (Lucid)
 
-**Impact:** Led frontend development and created intuitive trading experience for crypto users
+**Impact:**  
+Led frontend development and created intuitive trading experience for crypto users
+
+**URL:** *https://volibra.com*
 
 ---
 
@@ -69,34 +79,87 @@ A responsive eCommerce web application for online retail with modern UI/UX.
 - Pixel-perfect implementation from Figma designs
 - Performance-optimized responsive layouts
 
-**Tech Stack:** React, Ant Design, JavaScript, HTML, CSS
+**Tech Stack:**  
+React, Ant Design, JavaScript, HTML, CSS
 
-**Impact:** Delivered production-ready interfaces and ensured smooth cross-device experience
+**Impact:**  
+Delivered production-ready interfaces and ensured smooth cross-device experience
 
 ---
 
-## 🧱 Personal & Freelance Projects
+## 🧱 Personal & Freelance AI Projects
 
-### 🏫 School Management System
-A complete academic management platform for handling student enrollment, attendance, grades, and staff roles.
+### 🤖 LENS (Crypto Twitter Noise Filtering AI)
+**Role:** AI Engineer | Deployed on [Hugging Face](https://huggingface.co/spaces/solisoma/lens)
 
-**Features:**
-- Role-based dashboards for admin, teachers, and students
-- Attendance tracking and grade management
-- Analytics and reporting modules
-- Built for scalability and seamless school operations
-- Dockerized deployment for easy setup and scaling
-- RESTful API with NestJS backend architecture
+An agentic AI system that filters crypto Twitter/X noise using credibility-weighted influencer scoring.
 
-**Tech Stack:** React, NestJS, PostgreSQL, Docker, TypeScript, TypeORM
+**Key Features:**
+- Multi-agent architecture:
+  1. Searches Twitter/X for real-time discussions
+  2. Looks up influencer credibility from curated database
+  3. Weights signals using the scientist methodology
+  4. Presents actionable insights with confidence scores
+- Uses a **custom lightweight AgentsBuilder** created by me but similar to OpenAIAgentsSDK compatible with **XAI SDK**
+- Querying is optimized to retrieve structured results from the database
 
-**Status:** Under active development
+**Tech Stack:** Python, XAI SDK, Custom Lightweight AgentsBuilder, Multi-Agent Workflow, Gradio
+
+---
+
+### 🛠️ TechStore Customer Support AI
+**Role:** AI Engineer | Deployed on [Hugging Face](https://huggingface.co/spaces/solisoma/support)
+
+An AI-powered customer service agent connecting users to a computer products company backend.
+
+**Key Features:**
+- Single-agent architecture
+- Browse & search products from inventory database
+- Verify customer identity using email + PIN authentication
+- Track and manage orders in real-time
+- Place new orders for verified customers with inventory validation
+- Uses **OpenAIAgentsSDK** to orchestrate tool calls
+- Maintains persistent MCP (Model Context Protocol) connection for sub-second responses
+
+**Tech Stack:** Python, Gradio, GPT-4o-mini, MCP, OpenAIAgentsSDK
+
+---
+
+### 🏥 HealthAI (AI Health Metrics Calculator)
+**Role:** Full-Stack & AI Engineer | Deployed on [Vercel](https://healthcare-bice-nu.vercel.app/)
+
+An AI-powered health metrics calculator that computes BMI, BMR, and TDEE based on user input, then streams personalized wellness tips.
+
+**Key Features:**
+- Accepts user input for health metrics
+- Streams personalized recommendations using GPT-4
+- Built with **Next.js** frontend and **FastAPI** backend
+- Deployed to **Vercel**, **AWS Lambda**, **ECR**, and **App Runner**
+
+**Tech Stack:** Next.js, FastAPI, GPT-4, Docker, AWS Lambda, AWS App Runner
+
+---
+
+### 🧬 Digital Twin (RAG-Powered Knowledge Assistant)
+**Role:** AI Engineer | Deployed on Hugging Face / Cloud
+
+A knowledge assistant built using your **RAG system expertise**, handling complex query reasoning.
+
+**Key Features:**
+- Integrates retrieval-augmented generation using **recursive character text splitter**
+- Controls all tool workflows manually (no agent framework)
+- Uses a **decorator pattern** to convert Python functions/methods to tools GPT can understand
+- Dynamically orchestrates tool calls based on queries
+- Optimized chunking, cross-encoding, and query cleaning for >60% improved retrieval accuracy
+- Accuracy score improved from 3.4/5 → 4.78/5 and MRR from 0.7 → 0.9
+
+**Tech Stack:** Python, Gradio, RAG (Chroma, embeddings), Custom Tool Orchestration, GPT Models
 
 ---
 
 ## ⚙️ Open Source Developer Tools
 
-### 🧩 SMDLint (VSCode Extension)
+### 🧩 [SMDLint (VSCode Extension)](https://marketplace.visualstudio.com/items?itemName=solisoma-smd.smd-lint)  
 A linting assistant for technical writers to ensure consistency and editorial standards.
 
 **Features:**
@@ -104,12 +167,12 @@ A linting assistant for technical writers to ensure consistency and editorial st
 - Streamlines writing workflows within VSCode
 - Improves content quality and consistency
 
-**Tech Stack:** TypeScript, VSCode Extension API
+**Tech Stack:** TypeScript, VSCode Extension API, [GitHub](https://github.com/solisoma/smd-lint)
 
 ---
 
-### 🪶 @solisoma/svelte-form
-A lightweight form management library for the Svelte ecosystem.
+### 🪶 [Svelte Form](https://github.com/solisoma/solisoma-svelte-form)  
+A lightweight form management library for Svelte.
 
 **Features:**
 - Intuitive form handling and validation APIs
@@ -120,7 +183,7 @@ A lightweight form management library for the Svelte ecosystem.
 
 ---
 
-### 🪟 @solisoma/svelte-modal
+### 🪟 [Svelte Modal](https://github.com/solisoma/solisoma-svelte-modal)  
 A modular modal component for Svelte applications.
 
 **Features:**
@@ -133,7 +196,7 @@ A modular modal component for Svelte applications.
 ---
 
 ### 🤖 Forex Trading Bot
-An automated trading system built with MQL5 for MetaTrader platforms.
+Automated trading system built with MQL5 for MetaTrader platforms.
 
 **Features:**
 - Backtesting capabilities with historical data
@@ -142,8 +205,6 @@ An automated trading system built with MQL5 for MetaTrader platforms.
 - Technical indicator integration
 
 **Tech Stack:** MQL5, MetaTrader
-
-**Status:** Completed and tested
 
 ---
 
@@ -187,12 +248,13 @@ An endless runner game built with Next.js.
 
 ## 💡 Philosophy & Technical Approach
 
-My professional projects demonstrate production-level experience building scalable systems for real users and businesses, with a strong emphasis on **NestJS backends, PostgreSQL databases, and Docker containerization**. 
+My professional projects demonstrate production-level experience building scalable systems for real users and businesses, with a strong emphasis on **NestJS and Django backends, PostgreSQL databases, and Docker containerization**.  
 
 I prioritize:
-- **Robust Backend Architecture:** Leveraging NestJS for maintainable, scalable APIs
-- **Data Integrity:** Using PostgreSQL with TypeORM for reliable, performant databases
+- **Robust Backend Architecture:** Leveraging NestJS, FastAPI and Django for maintainable, scalable APIs
+- **Data Integrity:** Using PostgreSQL with TypeORM or Django ORM for reliable, performant databases
 - **Modern Frontend:** React and Next.js with TypeScript for type-safe development
+- **AI Systems Expertise:** CrewAI, OpenAIAgentsSDK, AutoGen, LangGraph, LangChain, XAI SDK, custom lightweight agent builder
 - **DevOps Best Practices:** Docker for consistent deployment across environments
 - **Clean Code:** Following SOLID principles and writing testable, maintainable code
 
