@@ -5,7 +5,7 @@ from create_tools import create_tool
 from openai import OpenAI
 import requests
 from dotenv import load_dotenv
-from rag import fetch_context
+from rag import fetch_context, ingest_documents
 import gradio as gr
 
 load_dotenv(override=True)
@@ -65,6 +65,7 @@ class Me:
 
     def __init__(self) -> None:
         self.llm = OpenAI()
+        ingest_documents()
 
     def push(self, text):
         requests.post(
